@@ -5,7 +5,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jha-mona/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0f766e?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mona-jha.github.io/)
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&random=false&width=600&lines=AI+Engineer+at+AiraMatrix;Medical+Computer+Vision+%7C+Digital+Pathology;M.Tech+CS+%E2%80%94+ISI+Kolkata;PyTorch+%7C+ViT+%7C+VAE+%7C+SSL+%7C+CLIP+%7C+GNNs" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&random=false&width=600&lines=AI+Engineer+at+AiraMatrix;Computer+Vision+%7C+Deep+Learning;M.Tech+CS+%E2%80%94+ISI+Kolkata;PyTorch+%7C+ViT+%7C+VAE+%7C+SSL+%7C+CLIP+%7C+GNNs" alt="Typing SVG" />
 
 </div>
 
@@ -21,9 +21,9 @@ education:
   - M.Tech CS (Data Science) — ISI Kolkata (GATE CS 99.9 percentile)
   - B.Tech — OUAT
 currently_building:
-  - Cell-level anomaly detection in bone marrow whole slide images
-  - SSL feature extractors (ViT, VAE) on 50K+ unlabeled pathology tiles
-  - Generative models (diffusion, GANs) for histopathology reconstruction
+  - Anomaly detection pipelines for high-resolution images
+  - SSL feature extractors (ViT, VAE) on 50K+ unlabeled image tiles
+  - Generative models (diffusion, GANs) for degraded region reconstruction
 dissertation:
   - Multimodal Fake Video Detection — CLIP, GATv2, BiLSTM (94.2% accuracy)
 open_to: AI/ML Engineer and Computer Vision Engineer roles
@@ -63,8 +63,8 @@ open_to: AI/ML Engineer and Computer Vision Engineer roles
   <img src="https://img.shields.io/badge/Whisper-0f172a?style=flat-square" />
   <img src="https://img.shields.io/badge/LoRA%2FPEFT-0f172a?style=flat-square" />
   <img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=flat-square&logo=huggingface&logoColor=black" />
-  <img src="https://img.shields.io/badge/Medical_Imaging_(WSIs)-0f172a?style=flat-square" />
-  <img src="https://img.shields.io/badge/OCR-0f172a?style=flat-square" />
+  <img src="https://img.shields.io/badge/Image_Classification-0f172a?style=flat-square" />
+  <img src="https://img.shields.io/badge/Object_Detection-0f172a?style=flat-square" />
 </p>
 
 ---
@@ -73,7 +73,7 @@ open_to: AI/ML Engineer and Computer Vision Engineer roles
 
 > **AI Engineer** @ [AiraMatrix](https://airamatrix.com/) _(Jul 2025 – Present)_
 >
-> Deep learning for digital pathology — anomaly detection in bone marrow WSIs
+> Deep learning for automated image analysis — anomaly detection, inference optimization, generative modeling
 
 > **ML Audio Intern** @ Stormlight SLS _(May – Jul 2024)_
 >
